@@ -2,7 +2,7 @@
 This is the python toolbox and ArcGIS project for my final project of URP 5560. Here I use a python toolbox and python script to download data, process data, and characterize the change in NDVI pre and post wildfire in regards to slope and aspect.
 ## Use of AI: 
 AI was used to (partially) generate and debug both the data download script and the Python toolbox files. Snippets of conversations are attached to this document to show the original responses provided by AI. Additionally, both files were written and edited in VS Code with access to GitHub Copilot. The inline suggestions were applied only when they made sense. This significantly reduced the number of errors caused by syntax, order, changing variable names, etc. The chat feature was used one time, when I got a error message, I thought it was related to the indent but that did not end up being the case. The chat did help me with a issue I did not notice however.
-LLM Conversation screenshots can be found in the LLM Conversations folder in this repository. 
+LLM Conversations are within this repository with the work LLM in the filename.
 ## How to Run Program
 There are two scripts attached to this project they are meant to be run in this order
 1. DataDownload.py
