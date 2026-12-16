@@ -14,5 +14,27 @@ DataDownload Notes: The data download script is used to download all raster file
 3. Setinal Files Immediatly post Burn: Date range must be from the year following the burn. The location must overlap the other setinal raster.
 4. Setinal Files Longer after burn: This works best as the file closest to the present day. The location must overlap the other setinal raster.
 The setinal files produce both a red and a near-infrared (NIR) band that is downloaded as two seperate rasters. To make things easier, these were renamed before the python toolbox analysis. 
+### Vegetation Recovery Toolbox
+The Vegetation Recovery python toolbox contains four tools that are meant to be used together. This is the required order to run these tools.
+Initial tools:
+1. DEM Data Processing
+- Inputs: DEM File, Fire Perimeter Shapefile
+- Outputs: 3 types of rasters, each having a 2 versions: inside and outside the perimeter
+- Split DEM by inside vs outside
+- Slope inside and outside
+- Aspect Inside and outside
+2. NDVI Calculation
+- Inputs: Red Band and NIR Band rasters from matching dates, Fire perimeter shapefile
+- Outputs: NDVI raster for that year both inside and outside of the fire perimeter.
+- This tool is meant to be run for each year (for this specific project 2020,2021,and 2026) Producing 2 rasters each year, one inside and one outside of the perimeter
+3. Vegetation Recovery Analysis
+  - Inputs: Three NDVI rasters, one preburn, one postburn, and one close to modern.
+  - Outputs: Two difference in NDVI rasters, one showing the change in ndvi pre to post burn. The other showing the change from post burn to modern day.
+  - This can be run a second time with the NDVI rasters tht have data outside the perimeter, that way the final results can be compared to each other.
+4. Recovery Statistics Tool
+- Inputs: Change in NDVI raster, Slope Raster, Aspect Raster
+- Outputs: Two barplots, one polar projected showing change in NDVI based on aspect, the other normal barplot showing change based on slope. Each plot also is saved as a DBF table.
+- This is meant to be run for both of the NDVI difference rasters created in tool 3. It can also be run for the rasters outside of the perimeter to compare the results to each other.
 
+A image of the Modelbuilder window I used is also included within the files of this Respository.
 
