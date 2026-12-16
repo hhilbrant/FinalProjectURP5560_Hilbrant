@@ -13,7 +13,10 @@ DataDownload Notes: The data download script is used to download all raster file
 2. Setinal Files Pre-Burn. Date range must be from a single year, close but before the burn date.
 3. Setinal Files Immediatly post Burn: Date range must be from the year following the burn. The location must overlap the other setinal raster.
 4. Setinal Files Longer after burn: This works best as the file closest to the present day. The location must overlap the other setinal raster.
-The setinal files produce both a red and a near-infrared (NIR) band that is downloaded as two seperate rasters. To make things easier, these were renamed before the python toolbox analysis. 
+The setinal files produce both a red and a near-infrared (NIR) band that is downloaded as two seperate rasters. To make things easier, these were renamed before the python toolbox analysis.
+The rasters produce were too big to add to Github. It does take a while to download them so to mitgate that I also have a link to the rasters through cybox below:
+https://iastate.box.com/s/u2y4x39z3sf4nekvwz72u7x1q72m5cv1
+It is enabled to only be downloaded by people within Iowa State Unviersity
 ### Vegetation Recovery Toolbox
 The Vegetation Recovery python toolbox contains four tools that are meant to be used together. This is the required order to run these tools.
 Initial tools:
